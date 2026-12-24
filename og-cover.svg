@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDF8E7"/>
+      <stop offset="0.55" stop-color="#F7EDDC"/>
+      <stop offset="1" stop-color="#F3D8C6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.22" r="0.55">
+      <stop offset="0" stop-color="#EDB810" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#EDB810" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="930" cy="310" r="220" fill="#D7824F" opacity="0.16"/>
+  <circle cx="930" cy="310" r="150" fill="none" stroke="#BC9171" stroke-width="1.5" opacity="0.55"/>
+  <path d="M780 420c40-58 82-80 150-80s110 22 150 80" fill="none" stroke="#284534" stroke-width="2" opacity="0.35"/>
+  <path d="M835 395c0-34 27-58 57-58s57 24 57 58c0 28-35 55-57 72-22-17-57-44-57-72Z" fill="none" stroke="#284534" stroke-width="2.4" opacity="0.6"/>
+  <path d="M878 372c0-18 14-30 30-30s30 12 30 30c0 20-30 42-30 42s-30-22-30-42Z" fill="#D7824F" opacity="0.75"/>
+  <text x="96" y="220" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="28" letter-spacing="6" fill="#B96534">高端精研人寵共生護理品牌</text>
+  <text x="96" y="320" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="58" font-weight="700" fill="#1A1E29">真正愛寵的人</text>
+  <text x="96" y="398" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="58" font-weight="700" fill="#1A1E29">都在用 Decennia</text>
+  <text x="96" y="480" font-family="Arial, 'Noto Sans TC', sans-serif" font-size="24" fill="#5D5148">安全為諾，拾年如詩</text>
+  <text x="96" y="530" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#8A7A6B">SAFETY AS VOW, A DECADE'S FOND FLOW</text>
+  <g transform="translate(96 560)">
+    <path d="M0 18V0l14 18V0" fill="none" stroke="#284534" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M25 11c0-3 2.4-5 5-5s5 2 5 5c0 3.4-5 7-5 7s-5-3.6-5-7Z" fill="#D7824F"/>
+    <text x="40" y="17" font-family="Arial, sans-serif" font-size="11" fill="#EDB810" font-weight="700">10</text>
+  </g>
+</svg>
